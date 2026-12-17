@@ -2,6 +2,8 @@
 
 ## Contents
 
+- [Chapter 1: Machine Learning Next to Control and Estimation ](/chapters/ch01/ch01_ml_next_to_control.ipynb)
+
 
 
 

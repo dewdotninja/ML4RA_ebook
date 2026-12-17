@@ -1,4 +1,8 @@
-# ML4RA_ebook
-ML for Robotics and Automation, an English Textbook from Claude
+<img src="ml4ra_ebook_2300px.jpg" />
+
+
+
+
+an English Textbook from Claude
 
 

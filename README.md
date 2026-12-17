@@ -1,4 +1,4 @@
-<img src="ml4ra_ebook_2300px.jpg" />
+<img src="ml4ra_ebook_1200px.jpg" />
 
 
 

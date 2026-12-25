@@ -16,7 +16,7 @@ ___
 - [Chapter 9 — Training Craft: Modules, Losses, Early Stopping and Saving](/chapters/ch09/ch09_training_craft.ipynb)
 - [Chapter 10 — CNNs for Visual Inspection](/chapters/ch10/ch10_cnns_for_visual_inspection.ipynb)
 - [Chapter 11 — Sequence Models for Machine and Robot Data](/chapters/ch11/ch11_sequence_models.ipynb)
-- [Chapter 12 — Attention_and_Transformers](/chapters/ch12/ch12_attention_and_transformers.ipynb)
+- [Chapter 12 — Attention and Transformers](/chapters/ch12/ch12_attention_and_transformers.ipynb)
 - [Chapter 13 — Reinforcement Learning Foundations](/chapters/ch13/ch13_RL_foundations.ipynb)
 - [Chapter 14 — Deep Reinforcement Learning for Robot Control](/chapters/ch14/ch14_deep_RL.ipynb)
 - [Chapter 15 — Reinforcement Learning for PID Tuning](/chapters/ch15/ch15_RL_pid_tuning.ipynb)
